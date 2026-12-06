@@ -1,0 +1,8 @@
+N is matrix size
+N^2 for iterating each point
+N^2 at each point trying each square
+total N^4
+
+number of #: 1332
+number of .: 18549 
+ratio 0.07
